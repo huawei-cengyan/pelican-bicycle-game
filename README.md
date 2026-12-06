@@ -19,7 +19,7 @@
 
 ## 运行
 
-直接用浏览器打开 `index.html`，或用任意静态服务器：
+本仓库的 `index.html` 已把精灵图以 data URI 内嵌，是完全自包含的单文件版本。直接用浏览器打开 `index.html`，或用任意静态服务器：
 
 ```bash
 python3 -m http.server 8000
